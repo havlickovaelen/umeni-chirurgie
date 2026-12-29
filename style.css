@@ -1,0 +1,104 @@
+body{
+    background-color: #F4F0E6;
+    color:rgb(65, 32, 32);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+nav{
+    text-align: right;
+}
+nav a {
+    margin-right: 25px;
+    color:  rgb(155, 90, 127);
+    font-size: 20px;
+    text-decoration: none;
+     
+}
+nav a:hover{
+    text-decoration: underline;
+}
+    
+    h1{
+        text-align: center;
+        font-size: 60px;
+        color: rgb(106, 132, 62);
+    }
+
+    header h2{
+        text-align: center;
+        font-size: 30px;
+    }
+
+    img{
+         width: 90%;
+         display: block;
+         margin: auto;
+         margin-bottom: 35px;
+    }
+
+    section h2{
+        color:  rgb(106, 132, 62);
+        font-size: 45px;
+        text-align: center;
+        margin-top: 70px;
+    }
+
+    article{
+        margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;
+    }
+
+    article h3{
+        color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;
+    }
+
+    main p{
+        line-height: 1.8;
+    }
+
+    article p:first-child {
+    color: darkolivegreen;
+    font-weight: bold;
+    font-size: 25px;
+    }
+    
+      article p {
+    font-size: 18px;
+}
+    
+  .úvod {
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;
+}
+.úvod {
+    border: 1px solid #D8CBB5;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 800px;
+}
+header h1::after {
+    content: "";
+    display: block;
+    width: 650px;
+    height: 2px;
+    background-color: #A47770;
+    margin: 15px auto;
+}
+section h2::after {
+    content: "";
+    display: block;
+    width: 300px;
+    height: 2px;
+    background-color: #D8CBB5;
+    margin: 10px auto;
+}

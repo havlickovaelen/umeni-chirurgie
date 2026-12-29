@@ -1,0 +1,316 @@
+body{
+    background-color: #F4F0E6;
+    color:rgb(65, 32, 32);
+    font-family: Georgia, 'Times New Roman', Times, serif;}
+nav{
+    text-align: right;}
+nav a {
+    margin-right: 25px;
+    color:  rgb(155, 90, 127);
+    font-size: 20px;
+    text-decoration: none;}
+nav a:hover{
+    text-decoration: underline;}
+h1{
+        text-align: center;
+        font-size: 60px;
+        color: rgb(106, 132, 62)}
+    section h2{
+        color:  rgb(106, 132, 62);
+        font-size: 45px;
+        text-align: center;
+        margin-top: 70px;}
+header h1::after {
+    content: "";
+    display: block;
+    width: 590px;
+    height: 2px;
+    background-color: #A47770;
+    margin: 15px auto;}
+.vyznam-chirurgie p{
+     max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.vyznam-chirurgie{
+     border: 1px solid #D8CBB5;
+    padding: 1px;
+    margin: 20px auto;
+    max-width: 900px;
+    margin-top: 50px;}
+    .chirurgove{
+     display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;}
+.chirurgove img{
+    width: 30%;
+    margin-top: 50px;}
+.chirurg h2:after{
+    content: "";
+    display: block;
+    width: 430px;
+    height: 2px;
+    background-color: #D8CBB5;
+    margin: 10px auto;}
+.chirurg p{
+     line-height: 1.8;
+     font-size: 18px;}
+hr{
+    border: none;
+    height: 2px;
+    background-color:  #A47770;
+    width: 100%;
+    margin: 50px 0;}
+.minulost{
+    margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;}
+.minulost h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.minulost p{
+     max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.přítomnost{
+   margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto; }
+.přítomnost h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.přítomnost p{
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.druhy{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-direction: row-reverse;}
+.druhy img{
+    width: 50%;
+    margin-top: 50px;}
+.druhy2 h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.druhy2 ul{
+    font-size: 18px;
+    line-height: 1.8;
+    list-style-type: disc;
+    padding-left: 30px;}
+.druhy2 li{
+    margin-bottom: 10px;}
+.druhy2{
+    border: 1px solid #D8CBB5;
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 900px;
+    margin-top: 70px;}
+.sal{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;}
+.sal img{
+   width: 50%;
+    margin-top: 50px;}
+.sal h2::after{
+     content: "";
+    display: block;
+    width: 490px;
+    height: 2px;
+    background-color: #D8CBB5;
+    margin: 10px auto;}
+.sal p{
+  line-height: 1.8;
+     font-size: 18px;}
+.drive{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    flex-direction: row-reverse;}
+.drive img{
+    width: 50%;
+    margin-top: 10px;}
+.dříve{
+   margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;
+    margin-top: 50px;}
+.dříve h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.dříve p{
+     max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+
+.dneska img{
+    width: 50%;
+    margin-top: 10px; }
+.dnes{
+   margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;
+    margin-top: 50px;  }
+.dnes h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.dnes p{
+     max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.dneska{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    flex-direction: row-reverse;}
+.nastroje drive{
+   display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    flex-direction: row-reverse; }
+.nastroje drive img{
+    width: 50%;
+    margin-top: 10px; }
+.operační nástroje dříve{
+     margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;
+    margin-top: 50px;  }
+.operační nástroje dříve h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.operační nástroje dříve p{
+      max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.vybaveni{
+display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    flex-direction: row-reverse;}
+.vybaveni img{
+    width: 50%;
+    margin-top: 10px;  }
+.nastroje dnes{
+   margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;
+    margin-top: 50px;   }
+.nastroje dnes h3{
+   color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center; }
+.nastroje dnes p{
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;; }
+.prubeh h2::after{
+content: "";
+    display: block;
+    width: 500px;
+    height: 2px;
+    background-color: #D8CBB5;
+    margin: 10px auto;}
+article{
+    margin-bottom: 40px;
+        background-color: #dbd4c8;
+        padding: 20px;
+        border-radius: 8px;
+         width: 55%;
+         text-align: center;
+    margin: 0 auto 25px auto;}
+article h3{
+  color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+article p{
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align:center;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 0 20px;;}
+.tym{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-direction: row-reverse;}
+.tym img{
+    width: 50%;
+    margin-top: 50px;
+    margin-bottom: 40px;}
+.tým h3{
+    color: rgb(155, 90, 127)  ;
+        font-size: 25px;
+        text-align: center;}
+.tým ul{
+    font-size: 18px;
+    line-height: 1.8;
+    list-style-type: disc;
+    padding-left: 30px;}
+.tým li{
+    margin-bottom: 10px;}
+.tým{
+    border: 1px solid #D8CBB5;
+    padding: 10px;
+    margin: 20px auto;
+    max-width: 900px;
+    margin-top: 70px;}
